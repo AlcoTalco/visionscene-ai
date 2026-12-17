@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+<title id="title">VisionScene AI — resultados registrados</title>
+<desc id="description">mAP50 de detección 0.935; mAP50 de máscaras 0.838; mIoU semántica 0.533. Cuatro imágenes de validación por conjunto.</desc>
+<rect width="960" height="540" rx="18" fill="#101824"/>
+<g font-family="system-ui,Arial,sans-serif">
+<text x="54" y="85" fill="#f1f6fc" font-size="48" font-weight="700">VisionScene AI</text>
+<text x="56" y="128" fill="#9db9d3" font-size="24">Resultados registrados · ejercicios de visión artificial</text>
+<g fill="#e1eaf2" font-size="24" font-weight="600">
+<text x="56" y="200">Detección · mAP50</text><text x="904" y="200" text-anchor="end">0,935</text>
+<text x="56" y="300">Máscaras · mAP50</text><text x="904" y="300" text-anchor="end">0,838</text>
+<text x="56" y="400">Semántica · mIoU</text><text x="904" y="400" text-anchor="end">0,533</text>
+</g>
+<rect x="56" y="218" width="848" height="24" rx="12" fill="#27364a"/><rect x="56" y="218" width="793" height="24" rx="12" fill="#51b7ff"/>
+<rect x="56" y="318" width="848" height="24" rx="12" fill="#27364a"/><rect x="56" y="318" width="710" height="24" rx="12" fill="#956bfa"/>
+<rect x="56" y="418" width="848" height="24" rx="12" fill="#27364a"/><rect x="56" y="418" width="452" height="24" rx="12" fill="#53d4b0"/>
+<text x="56" y="496" fill="#9db9d3" font-size="20">Validación de demostración: 4 imágenes por conjunto (escala de 0 a 1).</text>
+</g></svg>
