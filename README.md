@@ -42,7 +42,9 @@
 
 ### Capturas de pantalla
 
-Las capturas del laboratorio están pendientes de incorporación. La aplicación pública permite experimentar con imágenes propias.
+![Resumen visual de métricas del laboratorio](./assets/metricas.svg)
+
+*Gráfico elaborado con los resultados registrados. Las fotografías del material académico no se incluyen en esta versión pública. La aplicación permite experimentar con imágenes propias.*
 
 El registro original incluye una prueba de detección con mAP50 de 0,935 y una prueba semántica con mIoU de 0,533. Se usaron únicamente cuatro imágenes de validación por conjunto; estos resultados describen la demostración y no estiman la capacidad de generalización. [Resultados registrados](./resultados.json).
 
