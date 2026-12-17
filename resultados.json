@@ -1,0 +1,21 @@
+{
+  "deteccion": {
+    "Precision": 0.904513,
+    "Recall": 0.628254,
+    "mAP50": 0.935404,
+    "mAP50-95": 0.653977
+  },
+  "instancias": {
+    "Box mAP50-95": 0.647565,
+    "Mask mAP50": 0.837561,
+    "Mask mAP50-95": 0.581914
+  },
+  "semantica": {
+    "mIoU": 0.533365,
+    "Pixel Accuracy": 0.939765
+  },
+  "rendimiento": {
+    "latencia_ms": 28.924739999956728,
+    "fps": 34.57248016754848
+  }
+}
